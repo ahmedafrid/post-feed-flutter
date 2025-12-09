@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "title": "Morning Yoga Flow",
+    "date": "2025-01-10",
+    "description": "A gentle 30-minute sequence to stretch your body and calm your mind.",
+    "imageUrl": "https://picsum.photos/seed/yoga/500"
+  },
+  {
+    "id": 2,
+    "title": "Cardio Burn Workout",
+    "date": "2025-01-12",
+    "description": "A high-energy routine focused on increasing stamina and boosting metabolism.",
+    "imageUrl": "https://picsum.photos/seed/cardio/500"
+  },
+  {
+    "id": 3,
+    "title": "Mindful Breathing Meditation",
+    "date": "2025-01-14",
+    "description": "Guided breathing practice to reduce stress and improve mental clarity.",
+    "imageUrl": "https://picsum.photos/seed/breathe/500"
+  },
+  {
+    "id": 4,
+    "title": "Strength Training Basics",
+    "date": "2025-01-16",
+    "description": "An introduction to bodyweight exercises for muscle activation and posture control.",
+    "imageUrl": "https://picsum.photos/seed/strength/500"
+  },
+  {
+    "id": 5,
+    "title": "Evening Stretch Routine",
+    "date": "2025-01-18",
+    "description": "Wind down your day and release tension with a relaxing stretch flow.",
+    "imageUrl": "https://picsum.photos/seed/stretch/500"
+  },
+  {
+    "id": 6,
+    "title": "HIIT Power Session",
+    "date": "2025-01-20",
+    "description": "Short intense bursts of activity to elevate endurance and burn fat effectively.",
+    "imageUrl": "https://picsum.photos/seed/hiit/500"
+  },
+  {
+    "id": 7,
+    "title": "Core Stability Training",
+    "date": "2025-01-22",
+    "description": "Focused exercises to strengthen your core muscles and improve balance.",
+    "imageUrl": "https://picsum.photos/seed/core/500"
+  },
+  {
+    "id": 8,
+    "title": "Pilates Body Alignment",
+    "date": "2025-01-24",
+    "description": "A controlled movement session to support posture and flexibility.",
+    "imageUrl": "https://picsum.photos/seed/pilates/500"
+  },
+  {
+    "id": 9,
+    "title": "Mind & Body Reset",
+    "date": "2025-01-26",
+    "description": "A restorative practice that blends meditation and gentle body movement.",
+    "imageUrl": "https://picsum.photos/seed/reset/500"
+  },
+  {
+    "id": 10,
+    "title": "Outdoor Walk Challenge",
+    "date": "2025-01-28",
+    "description": "Track your steps, explore nature, and boost your mood with movement.",
+    "imageUrl": "https://picsum.photos/seed/walk/500"
+  }
+]
